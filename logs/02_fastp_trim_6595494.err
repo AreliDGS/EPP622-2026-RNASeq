@@ -1,0 +1,576 @@
+Detecting adapter sequence for read1...
+No adapter detected for read1
+
+Detecting adapter sequence for read2...
+No adapter detected for read2
+
+Read1 before filtering:
+total reads: 25963950
+total bases: 3749830650
+Q20 bases: 3702273502(98.7318%)
+Q30 bases: 3602207833(96.0632%)
+Q40 bases: 3007767460(80.2108%)
+
+Read2 before filtering:
+total reads: 25963950
+total bases: 3730997083
+Q20 bases: 3682706728(98.7057%)
+Q30 bases: 3585757678(96.1072%)
+Q40 bases: 3036417758(81.3835%)
+
+Read1 after filtering:
+total reads: 25959929
+total bases: 3745053936
+Q20 bases: 3697656948(98.7344%)
+Q30 bases: 3597895510(96.0706%)
+Q40 bases: 3004408174(80.2234%)
+
+Read2 after filtering:
+total reads: 25959929
+total bases: 3726368284
+Q20 bases: 3678301085(98.7101%)
+Q30 bases: 3581615719(96.1155%)
+Q40 bases: 3033046859(81.3942%)
+
+Filtering result:
+reads passed filter: 51919858
+reads failed due to low quality: 6164
+reads failed due to too many N: 1878
+reads failed due to too short: 0
+reads failed due to adapter dimer: 0
+reads with adapter trimmed: 1758974
+bases trimmed due to adapters: 8558530
+
+Duplication rate: 19.1667%
+
+Insert size peak (evaluated by paired-end reads): 187
+
+JSON report: results/02_trimmed/Col_0h_rep1.fastp.json
+HTML report: results/02_trimmed/Col_0h_rep1.fastp.html
+
+fastp --in1 raw_data/Col_0h_rep1_1.fastq.gz --out1 results/02_trimmed/Col_0h_rep1_1.trimmed.fastq.gz --in2 raw_data/Col_0h_rep1_2.fastq.gz --out2 results/02_trimmed/Col_0h_rep1_2.trimmed.fastq.gz --detect_adapter_for_pe --thread 12 --json results/02_trimmed/Col_0h_rep1.fastp.json --html results/02_trimmed/Col_0h_rep1.fastp.html 
+fastp v1.3.7, time used: 87 seconds
+Detecting adapter sequence for read1...
+No adapter detected for read1
+
+Detecting adapter sequence for read2...
+No adapter detected for read2
+
+Read1 before filtering:
+total reads: 26387873
+total bases: 3817096290
+Q20 bases: 3775177710(98.9018%)
+Q30 bases: 3683732757(96.5062%)
+Q40 bases: 3124654563(81.8595%)
+
+Read2 before filtering:
+total reads: 26387873
+total bases: 3799385793
+Q20 bases: 3756613554(98.8742%)
+Q30 bases: 3668379995(96.5519%)
+Q40 bases: 3149433295(82.8932%)
+
+Read1 after filtering:
+total reads: 26382890
+total bases: 3811993843
+Q20 bases: 3770242580(98.9047%)
+Q30 bases: 3679093550(96.5136%)
+Q40 bases: 3120978227(81.8726%)
+
+Read2 after filtering:
+total reads: 26382890
+total bases: 3794512030
+Q20 bases: 3751976386(98.879%)
+Q30 bases: 3663999743(96.5605%)
+Q40 bases: 3145826890(82.9046%)
+
+Filtering result:
+reads passed filter: 52765780
+reads failed due to low quality: 5582
+reads failed due to too many N: 4384
+reads failed due to too short: 0
+reads failed due to adapter dimer: 0
+reads with adapter trimmed: 1850524
+bases trimmed due to adapters: 8842275
+
+Duplication rate: 19.7456%
+
+Insert size peak (evaluated by paired-end reads): 187
+
+JSON report: results/02_trimmed/Col_0h_rep2.fastp.json
+HTML report: results/02_trimmed/Col_0h_rep2.fastp.html
+
+fastp --in1 raw_data/Col_0h_rep2_1.fastq.gz --out1 results/02_trimmed/Col_0h_rep2_1.trimmed.fastq.gz --in2 raw_data/Col_0h_rep2_2.fastq.gz --out2 results/02_trimmed/Col_0h_rep2_2.trimmed.fastq.gz --detect_adapter_for_pe --thread 12 --json results/02_trimmed/Col_0h_rep2.fastp.json --html results/02_trimmed/Col_0h_rep2.fastp.html 
+fastp v1.3.7, time used: 86 seconds
+Detecting adapter sequence for read1...
+No adapter detected for read1
+
+Detecting adapter sequence for read2...
+No adapter detected for read2
+
+Read1 before filtering:
+total reads: 24861325
+total bases: 3597063021
+Q20 bases: 3555551752(98.846%)
+Q30 bases: 3465761646(96.3498%)
+Q40 bases: 2927732692(81.3923%)
+
+Read2 before filtering:
+total reads: 24861325
+total bases: 3582061931
+Q20 bases: 3541889698(98.8785%)
+Q30 bases: 3458889536(96.5614%)
+Q40 bases: 2969853652(82.9091%)
+
+Read1 after filtering:
+total reads: 24856848
+total bases: 3592208020
+Q20 bases: 3550862785(98.849%)
+Q30 bases: 3461371359(96.3578%)
+Q40 bases: 2924315359(81.4072%)
+
+Read2 after filtering:
+total reads: 24856848
+total bases: 3577368856
+Q20 bases: 3537419738(98.8833%)
+Q30 bases: 3454669470(96.5701%)
+Q40 bases: 2966385664(82.9209%)
+
+Filtering result:
+reads passed filter: 49713696
+reads failed due to low quality: 5086
+reads failed due to too many N: 3868
+reads failed due to too short: 0
+reads failed due to adapter dimer: 0
+reads with adapter trimmed: 1774262
+bases trimmed due to adapters: 8532565
+
+Duplication rate: 18.025%
+
+Insert size peak (evaluated by paired-end reads): 188
+
+JSON report: results/02_trimmed/Col_0h_rep3.fastp.json
+HTML report: results/02_trimmed/Col_0h_rep3.fastp.html
+
+fastp --in1 raw_data/Col_0h_rep3_1.fastq.gz --out1 results/02_trimmed/Col_0h_rep3_1.trimmed.fastq.gz --in2 raw_data/Col_0h_rep3_2.fastq.gz --out2 results/02_trimmed/Col_0h_rep3_2.trimmed.fastq.gz --detect_adapter_for_pe --thread 12 --json results/02_trimmed/Col_0h_rep3.fastp.json --html results/02_trimmed/Col_0h_rep3.fastp.html 
+fastp v1.3.7, time used: 80 seconds
+Detecting adapter sequence for read1...
+No adapter detected for read1
+
+Detecting adapter sequence for read2...
+No adapter detected for read2
+
+Read1 before filtering:
+total reads: 26889089
+total bases: 3881430560
+Q20 bases: 3831352250(98.7098%)
+Q30 bases: 3726450434(96.0071%)
+Q40 bases: 3108697437(80.0915%)
+
+Read2 before filtering:
+total reads: 26889089
+total bases: 3862389661
+Q20 bases: 3811972202(98.6947%)
+Q30 bases: 3711101216(96.083%)
+Q40 bases: 3141234586(81.3288%)
+
+Read1 after filtering:
+total reads: 26884986
+total bases: 3876348077
+Q20 bases: 3826442370(98.7126%)
+Q30 bases: 3721870572(96.0149%)
+Q40 bases: 3105161896(80.1053%)
+
+Read2 after filtering:
+total reads: 26884986
+total bases: 3857436995
+Q20 bases: 3807255217(98.6991%)
+Q30 bases: 3706669042(96.0915%)
+Q40 bases: 3137642831(81.3401%)
+
+Filtering result:
+reads passed filter: 53769972
+reads failed due to low quality: 6116
+reads failed due to too many N: 2090
+reads failed due to too short: 0
+reads failed due to adapter dimer: 0
+reads with adapter trimmed: 1879834
+bases trimmed due to adapters: 9160303
+
+Duplication rate: 17.9136%
+
+Insert size peak (evaluated by paired-end reads): 187
+
+JSON report: results/02_trimmed/Col_3h_rep1.fastp.json
+HTML report: results/02_trimmed/Col_3h_rep1.fastp.html
+
+fastp --in1 raw_data/Col_3h_rep1_1.fastq.gz --out1 results/02_trimmed/Col_3h_rep1_1.trimmed.fastq.gz --in2 raw_data/Col_3h_rep1_2.fastq.gz --out2 results/02_trimmed/Col_3h_rep1_2.trimmed.fastq.gz --detect_adapter_for_pe --thread 12 --json results/02_trimmed/Col_3h_rep1.fastp.json --html results/02_trimmed/Col_3h_rep1.fastp.html 
+fastp v1.3.7, time used: 87 seconds
+Detecting adapter sequence for read1...
+No adapter detected for read1
+
+Detecting adapter sequence for read2...
+No adapter detected for read2
+
+Read1 before filtering:
+total reads: 28472222
+total bases: 4128805657
+Q20 bases: 4082044200(98.8674%)
+Q30 bases: 3980683615(96.4125%)
+Q40 bases: 3369171248(81.6016%)
+
+Read2 before filtering:
+total reads: 28472222
+total bases: 4110714210
+Q20 bases: 4064214913(98.8688%)
+Q30 bases: 3968569422(96.5421%)
+Q40 bases: 3406483974(82.8684%)
+
+Read1 after filtering:
+total reads: 28467290
+total bases: 4123558655
+Q20 bases: 4076977026(98.8704%)
+Q30 bases: 3975937287(96.42%)
+Q40 bases: 3365435516(81.6148%)
+
+Read2 after filtering:
+total reads: 28467290
+total bases: 4105795221
+Q20 bases: 4059541622(98.8735%)
+Q30 bases: 3964160703(96.5504%)
+Q40 bases: 3402861061(82.8795%)
+
+Filtering result:
+reads passed filter: 56934580
+reads failed due to low quality: 5610
+reads failed due to too many N: 4254
+reads failed due to too short: 0
+reads failed due to adapter dimer: 0
+reads with adapter trimmed: 1861958
+bases trimmed due to adapters: 9044026
+
+Duplication rate: 18.9199%
+
+Insert size peak (evaluated by paired-end reads): 190
+
+JSON report: results/02_trimmed/Col_3h_rep2.fastp.json
+HTML report: results/02_trimmed/Col_3h_rep2.fastp.html
+
+fastp --in1 raw_data/Col_3h_rep2_1.fastq.gz --out1 results/02_trimmed/Col_3h_rep2_1.trimmed.fastq.gz --in2 raw_data/Col_3h_rep2_2.fastq.gz --out2 results/02_trimmed/Col_3h_rep2_2.trimmed.fastq.gz --detect_adapter_for_pe --thread 12 --json results/02_trimmed/Col_3h_rep2.fastp.json --html results/02_trimmed/Col_3h_rep2.fastp.html 
+fastp v1.3.7, time used: 88 seconds
+Detecting adapter sequence for read1...
+No adapter detected for read1
+
+Detecting adapter sequence for read2...
+No adapter detected for read2
+
+Read1 before filtering:
+total reads: 25054679
+total bases: 3624105079
+Q20 bases: 3583022592(98.8664%)
+Q30 bases: 3493848954(96.4058%)
+Q40 bases: 2954956103(81.5362%)
+
+Read2 before filtering:
+total reads: 25054679
+total bases: 3602297345
+Q20 bases: 3555516878(98.7014%)
+Q30 bases: 3461524942(96.0921%)
+Q40 bases: 2935277509(81.4835%)
+
+Read1 after filtering:
+total reads: 25050041
+total bases: 3619355068
+Q20 bases: 3578437222(98.8695%)
+Q30 bases: 3489560314(96.4139%)
+Q40 bases: 2951601152(81.5505%)
+
+Read2 after filtering:
+total reads: 25050041
+total bases: 3597864171
+Q20 bases: 3551318089(98.7063%)
+Q30 bases: 3457588883(96.1012%)
+Q40 bases: 2932106164(81.4957%)
+
+Filtering result:
+reads passed filter: 50100082
+reads failed due to low quality: 5738
+reads failed due to too many N: 3538
+reads failed due to too short: 0
+reads failed due to adapter dimer: 0
+reads with adapter trimmed: 1683092
+bases trimmed due to adapters: 8152586
+
+Duplication rate: 18.5896%
+
+Insert size peak (evaluated by paired-end reads): 195
+
+JSON report: results/02_trimmed/Col_3h_rep3.fastp.json
+HTML report: results/02_trimmed/Col_3h_rep3.fastp.html
+
+fastp --in1 raw_data/Col_3h_rep3_1.fastq.gz --out1 results/02_trimmed/Col_3h_rep3_1.trimmed.fastq.gz --in2 raw_data/Col_3h_rep3_2.fastq.gz --out2 results/02_trimmed/Col_3h_rep3_2.trimmed.fastq.gz --detect_adapter_for_pe --thread 12 --json results/02_trimmed/Col_3h_rep3.fastp.json --html results/02_trimmed/Col_3h_rep3.fastp.html 
+fastp v1.3.7, time used: 78 seconds
+Started analysis of Col_0h_rep1_1.trimmed.fastq.gz
+Started analysis of Col_0h_rep1_2.trimmed.fastq.gz
+Started analysis of Col_0h_rep2_1.trimmed.fastq.gz
+Started analysis of Col_0h_rep2_2.trimmed.fastq.gz
+Started analysis of Col_0h_rep3_1.trimmed.fastq.gz
+Started analysis of Col_0h_rep3_2.trimmed.fastq.gz
+Started analysis of Col_3h_rep1_1.trimmed.fastq.gz
+Started analysis of Col_3h_rep1_2.trimmed.fastq.gz
+Started analysis of Col_3h_rep2_1.trimmed.fastq.gz
+Started analysis of Col_3h_rep2_2.trimmed.fastq.gz
+Started analysis of Col_3h_rep3_1.trimmed.fastq.gz
+Started analysis of Col_3h_rep3_2.trimmed.fastq.gz
+Approx 5% complete for Col_0h_rep1_1.trimmed.fastq.gz
+Approx 5% complete for Col_0h_rep1_2.trimmed.fastq.gz
+Approx 5% complete for Col_0h_rep2_1.trimmed.fastq.gz
+Approx 5% complete for Col_0h_rep3_1.trimmed.fastq.gz
+Approx 5% complete for Col_0h_rep2_2.trimmed.fastq.gz
+Approx 5% complete for Col_0h_rep3_2.trimmed.fastq.gz
+Approx 5% complete for Col_3h_rep1_1.trimmed.fastq.gz
+Approx 5% complete for Col_3h_rep1_2.trimmed.fastq.gz
+Approx 5% complete for Col_3h_rep3_1.trimmed.fastq.gz
+Approx 5% complete for Col_3h_rep3_2.trimmed.fastq.gz
+Approx 5% complete for Col_3h_rep2_1.trimmed.fastq.gz
+Approx 5% complete for Col_3h_rep2_2.trimmed.fastq.gz
+Approx 10% complete for Col_0h_rep1_1.trimmed.fastq.gz
+Approx 10% complete for Col_0h_rep3_1.trimmed.fastq.gz
+Approx 10% complete for Col_0h_rep1_2.trimmed.fastq.gz
+Approx 10% complete for Col_0h_rep2_1.trimmed.fastq.gz
+Approx 10% complete for Col_0h_rep3_2.trimmed.fastq.gz
+Approx 10% complete for Col_0h_rep2_2.trimmed.fastq.gz
+Approx 10% complete for Col_3h_rep1_1.trimmed.fastq.gz
+Approx 10% complete for Col_3h_rep1_2.trimmed.fastq.gz
+Approx 10% complete for Col_3h_rep3_1.trimmed.fastq.gz
+Approx 10% complete for Col_3h_rep3_2.trimmed.fastq.gz
+Approx 10% complete for Col_3h_rep2_1.trimmed.fastq.gz
+Approx 10% complete for Col_3h_rep2_2.trimmed.fastq.gz
+Approx 15% complete for Col_0h_rep1_1.trimmed.fastq.gz
+Approx 15% complete for Col_0h_rep3_1.trimmed.fastq.gz
+Approx 15% complete for Col_0h_rep1_2.trimmed.fastq.gz
+Approx 15% complete for Col_0h_rep3_2.trimmed.fastq.gz
+Approx 15% complete for Col_0h_rep2_1.trimmed.fastq.gz
+Approx 15% complete for Col_0h_rep2_2.trimmed.fastq.gz
+Approx 15% complete for Col_3h_rep3_1.trimmed.fastq.gz
+Approx 15% complete for Col_3h_rep1_1.trimmed.fastq.gz
+Approx 15% complete for Col_3h_rep3_2.trimmed.fastq.gz
+Approx 15% complete for Col_3h_rep1_2.trimmed.fastq.gz
+Approx 15% complete for Col_3h_rep2_1.trimmed.fastq.gz
+Approx 15% complete for Col_3h_rep2_2.trimmed.fastq.gz
+Approx 20% complete for Col_0h_rep3_1.trimmed.fastq.gz
+Approx 20% complete for Col_0h_rep1_1.trimmed.fastq.gz
+Approx 20% complete for Col_0h_rep3_2.trimmed.fastq.gz
+Approx 20% complete for Col_0h_rep1_2.trimmed.fastq.gz
+Approx 20% complete for Col_0h_rep2_1.trimmed.fastq.gz
+Approx 20% complete for Col_3h_rep3_1.trimmed.fastq.gz
+Approx 20% complete for Col_0h_rep2_2.trimmed.fastq.gz
+Approx 20% complete for Col_3h_rep3_2.trimmed.fastq.gz
+Approx 20% complete for Col_3h_rep1_1.trimmed.fastq.gz
+Approx 20% complete for Col_3h_rep1_2.trimmed.fastq.gz
+Approx 20% complete for Col_3h_rep2_1.trimmed.fastq.gz
+Approx 20% complete for Col_3h_rep2_2.trimmed.fastq.gz
+Approx 25% complete for Col_0h_rep3_1.trimmed.fastq.gz
+Approx 25% complete for Col_0h_rep3_2.trimmed.fastq.gz
+Approx 25% complete for Col_0h_rep1_1.trimmed.fastq.gz
+Approx 25% complete for Col_0h_rep1_2.trimmed.fastq.gz
+Approx 25% complete for Col_3h_rep3_1.trimmed.fastq.gz
+Approx 25% complete for Col_0h_rep2_1.trimmed.fastq.gz
+Approx 25% complete for Col_3h_rep3_2.trimmed.fastq.gz
+Approx 25% complete for Col_0h_rep2_2.trimmed.fastq.gz
+Approx 25% complete for Col_3h_rep1_2.trimmed.fastq.gz
+Approx 25% complete for Col_3h_rep1_1.trimmed.fastq.gz
+Approx 25% complete for Col_3h_rep2_1.trimmed.fastq.gz
+Approx 30% complete for Col_0h_rep3_1.trimmed.fastq.gz
+Approx 25% complete for Col_3h_rep2_2.trimmed.fastq.gz
+Approx 30% complete for Col_0h_rep3_2.trimmed.fastq.gz
+Approx 30% complete for Col_0h_rep1_1.trimmed.fastq.gz
+Approx 30% complete for Col_0h_rep1_2.trimmed.fastq.gz
+Approx 30% complete for Col_3h_rep3_1.trimmed.fastq.gz
+Approx 30% complete for Col_3h_rep3_2.trimmed.fastq.gz
+Approx 30% complete for Col_0h_rep2_1.trimmed.fastq.gz
+Approx 30% complete for Col_0h_rep2_2.trimmed.fastq.gz
+Approx 30% complete for Col_3h_rep1_2.trimmed.fastq.gz
+Approx 30% complete for Col_3h_rep1_1.trimmed.fastq.gz
+Approx 35% complete for Col_0h_rep3_1.trimmed.fastq.gz
+Approx 35% complete for Col_0h_rep3_2.trimmed.fastq.gz
+Approx 30% complete for Col_3h_rep2_1.trimmed.fastq.gz
+Approx 30% complete for Col_3h_rep2_2.trimmed.fastq.gz
+Approx 35% complete for Col_3h_rep3_2.trimmed.fastq.gz
+Approx 35% complete for Col_0h_rep1_2.trimmed.fastq.gz
+Approx 35% complete for Col_0h_rep1_1.trimmed.fastq.gz
+Approx 35% complete for Col_0h_rep2_1.trimmed.fastq.gz
+Approx 35% complete for Col_3h_rep3_1.trimmed.fastq.gz
+Approx 35% complete for Col_0h_rep2_2.trimmed.fastq.gz
+Approx 35% complete for Col_3h_rep1_1.trimmed.fastq.gz
+Approx 35% complete for Col_3h_rep1_2.trimmed.fastq.gz
+Approx 40% complete for Col_0h_rep3_1.trimmed.fastq.gz
+Approx 40% complete for Col_0h_rep3_2.trimmed.fastq.gz
+Approx 35% complete for Col_3h_rep2_1.trimmed.fastq.gz
+Approx 40% complete for Col_3h_rep3_2.trimmed.fastq.gz
+Approx 35% complete for Col_3h_rep2_2.trimmed.fastq.gz
+Approx 40% complete for Col_0h_rep1_1.trimmed.fastq.gz
+Approx 40% complete for Col_0h_rep1_2.trimmed.fastq.gz
+Approx 40% complete for Col_0h_rep2_1.trimmed.fastq.gz
+Approx 40% complete for Col_3h_rep3_1.trimmed.fastq.gz
+Approx 40% complete for Col_0h_rep2_2.trimmed.fastq.gz
+Approx 40% complete for Col_3h_rep1_1.trimmed.fastq.gz
+Approx 40% complete for Col_3h_rep1_2.trimmed.fastq.gz
+Approx 45% complete for Col_0h_rep3_1.trimmed.fastq.gz
+Approx 45% complete for Col_0h_rep3_2.trimmed.fastq.gz
+Approx 45% complete for Col_3h_rep3_2.trimmed.fastq.gz
+Approx 40% complete for Col_3h_rep2_1.trimmed.fastq.gz
+Approx 45% complete for Col_0h_rep1_1.trimmed.fastq.gz
+Approx 45% complete for Col_0h_rep1_2.trimmed.fastq.gz
+Approx 45% complete for Col_3h_rep3_1.trimmed.fastq.gz
+Approx 45% complete for Col_0h_rep2_1.trimmed.fastq.gz
+Approx 40% complete for Col_3h_rep2_2.trimmed.fastq.gz
+Approx 45% complete for Col_0h_rep2_2.trimmed.fastq.gz
+Approx 45% complete for Col_3h_rep1_1.trimmed.fastq.gz
+Approx 50% complete for Col_0h_rep3_1.trimmed.fastq.gz
+Approx 45% complete for Col_3h_rep1_2.trimmed.fastq.gz
+Approx 50% complete for Col_0h_rep3_2.trimmed.fastq.gz
+Approx 50% complete for Col_3h_rep3_2.trimmed.fastq.gz
+Approx 50% complete for Col_0h_rep1_1.trimmed.fastq.gz
+Approx 50% complete for Col_3h_rep3_1.trimmed.fastq.gz
+Approx 45% complete for Col_3h_rep2_1.trimmed.fastq.gz
+Approx 50% complete for Col_0h_rep1_2.trimmed.fastq.gz
+Approx 50% complete for Col_0h_rep2_1.trimmed.fastq.gz
+Approx 45% complete for Col_3h_rep2_2.trimmed.fastq.gz
+Approx 50% complete for Col_0h_rep2_2.trimmed.fastq.gz
+Approx 50% complete for Col_3h_rep1_1.trimmed.fastq.gz
+Approx 55% complete for Col_0h_rep3_1.trimmed.fastq.gz
+Approx 55% complete for Col_0h_rep3_2.trimmed.fastq.gz
+Approx 50% complete for Col_3h_rep1_2.trimmed.fastq.gz
+Approx 55% complete for Col_3h_rep3_2.trimmed.fastq.gz
+Approx 55% complete for Col_3h_rep3_1.trimmed.fastq.gz
+Approx 55% complete for Col_0h_rep1_1.trimmed.fastq.gz
+Approx 55% complete for Col_0h_rep1_2.trimmed.fastq.gz
+Approx 55% complete for Col_0h_rep2_1.trimmed.fastq.gz
+Approx 50% complete for Col_3h_rep2_1.trimmed.fastq.gz
+Approx 50% complete for Col_3h_rep2_2.trimmed.fastq.gz
+Approx 60% complete for Col_0h_rep3_1.trimmed.fastq.gz
+Approx 55% complete for Col_0h_rep2_2.trimmed.fastq.gz
+Approx 55% complete for Col_3h_rep1_1.trimmed.fastq.gz
+Approx 60% complete for Col_0h_rep3_2.trimmed.fastq.gz
+Approx 55% complete for Col_3h_rep1_2.trimmed.fastq.gz
+Approx 60% complete for Col_3h_rep3_2.trimmed.fastq.gz
+Approx 60% complete for Col_3h_rep3_1.trimmed.fastq.gz
+Approx 60% complete for Col_0h_rep1_1.trimmed.fastq.gz
+Approx 60% complete for Col_0h_rep2_1.trimmed.fastq.gz
+Approx 60% complete for Col_0h_rep1_2.trimmed.fastq.gz
+Approx 55% complete for Col_3h_rep2_1.trimmed.fastq.gz
+Approx 55% complete for Col_3h_rep2_2.trimmed.fastq.gz
+Approx 65% complete for Col_0h_rep3_1.trimmed.fastq.gz
+Approx 65% complete for Col_0h_rep3_2.trimmed.fastq.gz
+Approx 60% complete for Col_0h_rep2_2.trimmed.fastq.gz
+Approx 60% complete for Col_3h_rep1_1.trimmed.fastq.gz
+Approx 60% complete for Col_3h_rep1_2.trimmed.fastq.gz
+Approx 65% complete for Col_3h_rep3_2.trimmed.fastq.gz
+Approx 65% complete for Col_3h_rep3_1.trimmed.fastq.gz
+Approx 65% complete for Col_0h_rep1_1.trimmed.fastq.gz
+Approx 65% complete for Col_0h_rep1_2.trimmed.fastq.gz
+Approx 65% complete for Col_0h_rep2_1.trimmed.fastq.gz
+Approx 70% complete for Col_0h_rep3_1.trimmed.fastq.gz
+Approx 70% complete for Col_0h_rep3_2.trimmed.fastq.gz
+Approx 60% complete for Col_3h_rep2_1.trimmed.fastq.gz
+Approx 60% complete for Col_3h_rep2_2.trimmed.fastq.gz
+Approx 65% complete for Col_0h_rep2_2.trimmed.fastq.gz
+Approx 65% complete for Col_3h_rep1_1.trimmed.fastq.gz
+Approx 70% complete for Col_3h_rep3_2.trimmed.fastq.gz
+Approx 65% complete for Col_3h_rep1_2.trimmed.fastq.gz
+Approx 70% complete for Col_3h_rep3_1.trimmed.fastq.gz
+Approx 70% complete for Col_0h_rep1_1.trimmed.fastq.gz
+Approx 70% complete for Col_0h_rep2_1.trimmed.fastq.gz
+Approx 70% complete for Col_0h_rep1_2.trimmed.fastq.gz
+Approx 75% complete for Col_0h_rep3_1.trimmed.fastq.gz
+Approx 75% complete for Col_0h_rep3_2.trimmed.fastq.gz
+Approx 65% complete for Col_3h_rep2_1.trimmed.fastq.gz
+Approx 65% complete for Col_3h_rep2_2.trimmed.fastq.gz
+Approx 70% complete for Col_0h_rep2_2.trimmed.fastq.gz
+Approx 75% complete for Col_3h_rep3_2.trimmed.fastq.gz
+Approx 70% complete for Col_3h_rep1_1.trimmed.fastq.gz
+Approx 70% complete for Col_3h_rep1_2.trimmed.fastq.gz
+Approx 75% complete for Col_3h_rep3_1.trimmed.fastq.gz
+Approx 75% complete for Col_0h_rep1_1.trimmed.fastq.gz
+Approx 75% complete for Col_0h_rep2_1.trimmed.fastq.gz
+Approx 75% complete for Col_0h_rep1_2.trimmed.fastq.gz
+Approx 80% complete for Col_0h_rep3_2.trimmed.fastq.gz
+Approx 80% complete for Col_0h_rep3_1.trimmed.fastq.gz
+Approx 75% complete for Col_0h_rep2_2.trimmed.fastq.gz
+Approx 80% complete for Col_3h_rep3_2.trimmed.fastq.gz
+Approx 70% complete for Col_3h_rep2_1.trimmed.fastq.gz
+Approx 70% complete for Col_3h_rep2_2.trimmed.fastq.gz
+Approx 75% complete for Col_3h_rep1_1.trimmed.fastq.gz
+Approx 75% complete for Col_3h_rep1_2.trimmed.fastq.gz
+Approx 80% complete for Col_3h_rep3_1.trimmed.fastq.gz
+Approx 80% complete for Col_0h_rep1_1.trimmed.fastq.gz
+Approx 85% complete for Col_0h_rep3_2.trimmed.fastq.gz
+Approx 80% complete for Col_0h_rep2_1.trimmed.fastq.gz
+Approx 80% complete for Col_0h_rep1_2.trimmed.fastq.gz
+Approx 85% complete for Col_0h_rep3_1.trimmed.fastq.gz
+Approx 85% complete for Col_3h_rep3_2.trimmed.fastq.gz
+Approx 80% complete for Col_0h_rep2_2.trimmed.fastq.gz
+Approx 75% complete for Col_3h_rep2_1.trimmed.fastq.gz
+Approx 75% complete for Col_3h_rep2_2.trimmed.fastq.gz
+Approx 85% complete for Col_3h_rep3_1.trimmed.fastq.gz
+Approx 80% complete for Col_3h_rep1_1.trimmed.fastq.gz
+Approx 80% complete for Col_3h_rep1_2.trimmed.fastq.gz
+Approx 90% complete for Col_0h_rep3_2.trimmed.fastq.gz
+Approx 85% complete for Col_0h_rep1_1.trimmed.fastq.gz
+Approx 85% complete for Col_0h_rep2_1.trimmed.fastq.gz
+Approx 85% complete for Col_0h_rep1_2.trimmed.fastq.gz
+Approx 90% complete for Col_0h_rep3_1.trimmed.fastq.gz
+Approx 90% complete for Col_3h_rep3_2.trimmed.fastq.gz
+Approx 85% complete for Col_0h_rep2_2.trimmed.fastq.gz
+Approx 90% complete for Col_3h_rep3_1.trimmed.fastq.gz
+Approx 85% complete for Col_3h_rep1_1.trimmed.fastq.gz
+Approx 80% complete for Col_3h_rep2_1.trimmed.fastq.gz
+Approx 80% complete for Col_3h_rep2_2.trimmed.fastq.gz
+Approx 85% complete for Col_3h_rep1_2.trimmed.fastq.gz
+Approx 95% complete for Col_0h_rep3_2.trimmed.fastq.gz
+Approx 90% complete for Col_0h_rep1_1.trimmed.fastq.gz
+Approx 95% complete for Col_0h_rep3_1.trimmed.fastq.gz
+Approx 90% complete for Col_0h_rep2_1.trimmed.fastq.gz
+Approx 95% complete for Col_3h_rep3_2.trimmed.fastq.gz
+Approx 90% complete for Col_0h_rep1_2.trimmed.fastq.gz
+Approx 95% complete for Col_3h_rep3_1.trimmed.fastq.gz
+Approx 90% complete for Col_0h_rep2_2.trimmed.fastq.gz
+Approx 90% complete for Col_3h_rep1_1.trimmed.fastq.gz
+Approx 85% complete for Col_3h_rep2_1.trimmed.fastq.gz
+Approx 90% complete for Col_3h_rep1_2.trimmed.fastq.gz
+Approx 85% complete for Col_3h_rep2_2.trimmed.fastq.gz
+Approx 95% complete for Col_0h_rep1_1.trimmed.fastq.gz
+Approx 95% complete for Col_0h_rep2_1.trimmed.fastq.gz
+Approx 95% complete for Col_0h_rep1_2.trimmed.fastq.gz
+Approx 95% complete for Col_0h_rep2_2.trimmed.fastq.gz
+Approx 95% complete for Col_3h_rep1_1.trimmed.fastq.gz
+Approx 90% complete for Col_3h_rep2_1.trimmed.fastq.gz
+Approx 95% complete for Col_3h_rep1_2.trimmed.fastq.gz
+Approx 90% complete for Col_3h_rep2_2.trimmed.fastq.gz
+Approx 95% complete for Col_3h_rep2_1.trimmed.fastq.gz
+Approx 95% complete for Col_3h_rep2_2.trimmed.fastq.gz
+
+/// MultiQC 🔍 v1.35
+
+     update_config | Report title: Trimmed reads QC (PRJNA815365)
+       file_search | Search path: /lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/02_trimmed
+             fastp | Found 6 reports
+            fastqc | Found 12 reports
+     write_results | Data        : results/02_trimmed/multiqc_trimmed_report_data
+     write_results | Report      : results/02_trimmed/multiqc_trimmed_report.html
+           multiqc | MultiQC complete
+
+/// MultiQC 🔍 v1.35
+
+     update_config | Report title: Raw vs trimmed reads (PRJNA815365)
+     update_config | Prepending directory to sample names
+       file_search | Search path: /lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/01_qc_raw
+       file_search | Search path: /lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/02_trimmed
+             fastp | Found 6 reports
+      exec_modules | Updating module "fastp"
+            fastqc | Found 24 reports
+      exec_modules | Updating module "FastQC"
+     write_results | Data        : results/02_trimmed/multiqc_raw_and_trimmed_report_data
+     write_results | Report      : results/02_trimmed/multiqc_raw_and_trimmed_report.html
+           multiqc | MultiQC complete

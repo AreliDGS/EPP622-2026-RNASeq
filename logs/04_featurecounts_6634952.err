@@ -1,0 +1,107 @@
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.1.1
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 6 BAM files                                      ||
+||                                                                            ||
+||                           Col_0h_rep1.Aligned.sortedByCoord.out.bam        ||
+||                           Col_0h_rep2.Aligned.sortedByCoord.out.bam        ||
+||                           Col_0h_rep3.Aligned.sortedByCoord.out.bam        ||
+||                           Col_3h_rep1.Aligned.sortedByCoord.out.bam        ||
+||                           Col_3h_rep2.Aligned.sortedByCoord.out.bam        ||
+||                           Col_3h_rep3.Aligned.sortedByCoord.out.bam        ||
+||                                                                            ||
+||             Output file : gene_counts.txt                                  ||
+||                 Summary : gene_counts.txt.summary                          ||
+||              Paired-end : yes                                              ||
+||        Count read pairs : no                                               ||
+||              Annotation : genomic_modified.gff (GTF)                       ||
+||      Dir for temp files : ../04_counts                                     ||
+||                                                                            ||
+||                 Threads : 12                                               ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : not counted                                      ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file genomic_modified.gff ...                              ||
+||    Features : 33268                                                        ||
+||    Meta-features : 33245                                                   ||
+||    Chromosomes/contigs : 7                                                 ||
+||                                                                            ||
+|| Process BAM file Col_0h_rep1.Aligned.sortedByCoord.out.bam...              ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    The reads are assigned on the single-end mode.                          ||
+||    Total alignments : 52540531                                             ||
+||    Successfully assigned alignments : 50663982 (96.4%)                     ||
+||    Running time : 0.07 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Col_0h_rep2.Aligned.sortedByCoord.out.bam...              ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    The reads are assigned on the single-end mode.                          ||
+||    Total alignments : 53373584                                             ||
+||    Successfully assigned alignments : 51489087 (96.5%)                     ||
+||    Running time : 0.06 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Col_0h_rep3.Aligned.sortedByCoord.out.bam...              ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    The reads are assigned on the single-end mode.                          ||
+||    Total alignments : 50303127                                             ||
+||    Successfully assigned alignments : 48519489 (96.5%)                     ||
+||    Running time : 0.06 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Col_3h_rep1.Aligned.sortedByCoord.out.bam...              ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    The reads are assigned on the single-end mode.                          ||
+||    Total alignments : 54387129                                             ||
+||    Successfully assigned alignments : 52413188 (96.4%)                     ||
+||    Running time : 0.08 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Col_3h_rep2.Aligned.sortedByCoord.out.bam...              ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    The reads are assigned on the single-end mode.                          ||
+||    Total alignments : 57546201                                             ||
+||    Successfully assigned alignments : 55541339 (96.5%)                     ||
+||    Running time : 0.09 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Col_3h_rep3.Aligned.sortedByCoord.out.bam...              ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    The reads are assigned on the single-end mode.                          ||
+||    Total alignments : 50699320                                             ||
+||    Successfully assigned alignments : 48770652 (96.2%)                     ||
+||    Running time : 0.06 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "../04_counts/gene_count  ||
+|| s.txt.summary"                                                             ||
+||                                                                            ||
+\\============================================================================//
+
+
+/// MultiQC 🔍 v1.35
+
+     update_config | Report title: FeatureCounts assignment (PRJNA815365)
+       file_search | Search path: /lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/04_counts
+     featurecounts | Found 6 reports
+     write_results | Data        : results/04_counts/multiqc_featurecounts_report_data
+     write_results | Report      : results/04_counts/multiqc_featurecounts_report.html
+           multiqc | MultiQC complete

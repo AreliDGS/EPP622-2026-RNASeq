@@ -1,0 +1,248 @@
+########## 0. JOBS
+JobID                       JobName      State    Elapsed 
+------------ ---------------------- ---------- ---------- 
+6634851               01_fastqc_raw     FAILED   00:00:01 
+6634874               01_fastqc_raw  COMPLETED   00:04:54 
+6634875               02_fastp_trim     FAILED   00:00:01 
+6634934               02_fastp_trim CANCELLED+   00:00:23 
+6634947               02_fastp_trim  COMPLETED   00:13:47 
+6634949              03a_star_index  COMPLETED   00:01:03 
+6634950              03b_star_align  COMPLETED   00:20:03 
+6634951          03c_samtools_stats  COMPLETED   00:09:44 
+6634952            04_featurecounts  COMPLETED   00:02:40 
+6635090      sys/dashboard/sys/RSt+ CANCELLED+   00:09:51 
+6635234      sys/dashboard/sys/RSt+ CANCELLED+   00:00:41 
+6635238      sys/dashboard/sys/RSt+    RUNNING   00:18:07 
+
+########## 0. OUTPUT FILES
+ls: cannot access 'results/02_trimmed/multiqc_raw_and_trimmed/*.html': No such file or directory
+-rw------- 1 agonza84 isaac2846 573K Nov 20 16:03 results/01_qc_raw/Col_0h_rep1_1_fastqc.html
+-rw------- 1 agonza84 isaac2846 574K Nov 20 16:03 results/01_qc_raw/Col_0h_rep1_2_fastqc.html
+-rw------- 1 agonza84 isaac2846 574K Nov 20 16:03 results/01_qc_raw/Col_0h_rep2_1_fastqc.html
+-rw------- 1 agonza84 isaac2846 574K Nov 20 16:03 results/01_qc_raw/Col_0h_rep2_2_fastqc.html
+-rw------- 1 agonza84 isaac2846 572K Nov 20 16:03 results/01_qc_raw/Col_0h_rep3_1_fastqc.html
+-rw------- 1 agonza84 isaac2846 573K Nov 20 16:03 results/01_qc_raw/Col_0h_rep3_2_fastqc.html
+-rw------- 1 agonza84 isaac2846 576K Nov 20 16:03 results/01_qc_raw/Col_3h_rep1_1_fastqc.html
+-rw------- 1 agonza84 isaac2846 572K Nov 20 16:03 results/01_qc_raw/Col_3h_rep1_2_fastqc.html
+-rw------- 1 agonza84 isaac2846 576K Nov 20 16:03 results/01_qc_raw/Col_3h_rep2_1_fastqc.html
+-rw------- 1 agonza84 isaac2846 573K Nov 20 16:03 results/01_qc_raw/Col_3h_rep2_2_fastqc.html
+-rw------- 1 agonza84 isaac2846 576K Nov 20 16:03 results/01_qc_raw/Col_3h_rep3_1_fastqc.html
+-rw------- 1 agonza84 isaac2846 572K Nov 20 16:03 results/01_qc_raw/Col_3h_rep3_2_fastqc.html
+-rw------- 1 agonza84 isaac2846 2.4M Nov 20 16:04 results/01_qc_raw/multiqc_raw_report.html
+-rw------- 1 agonza84 isaac2846 478K Nov 20 16:11 results/02_trimmed/Col_0h_rep1.fastp.html
+-rw------- 1 agonza84 isaac2846 479K Nov 20 16:12 results/02_trimmed/Col_0h_rep2.fastp.html
+-rw------- 1 agonza84 isaac2846 479K Nov 20 16:13 results/02_trimmed/Col_0h_rep3.fastp.html
+-rw------- 1 agonza84 isaac2846 479K Nov 20 16:15 results/02_trimmed/Col_3h_rep1.fastp.html
+-rw------- 1 agonza84 isaac2846 479K Nov 20 16:16 results/02_trimmed/Col_3h_rep2.fastp.html
+-rw------- 1 agonza84 isaac2846 479K Nov 20 16:18 results/02_trimmed/Col_3h_rep3.fastp.html
+-rw------- 1 agonza84 isaac2846 2.7M Nov 20 16:23 results/02_trimmed/multiqc_raw_and_trimmed_report.html
+-rw------- 1 agonza84 isaac2846 2.6M Nov 20 16:23 results/02_trimmed/multiqc_trimmed_report.html
+-rw------- 1 agonza84 isaac2846 2.4M Nov 20 16:54 results/03_alignment/multiqc_alignment_report.html
+-rw------- 1 agonza84 isaac2846 2.1M Nov 20 16:47 results/04_counts/multiqc_featurecounts_report.html
+-rw------- 1 agonza84 isaac2846 2.9G Nov 20 16:27 results/03_alignment/Col_0h_rep1.Aligned.sortedByCoord.out.bam
+-rw------- 1 agonza84 isaac2846 2.8G Nov 20 16:31 results/03_alignment/Col_0h_rep2.Aligned.sortedByCoord.out.bam
+-rw------- 1 agonza84 isaac2846 2.7G Nov 20 16:34 results/03_alignment/Col_0h_rep3.Aligned.sortedByCoord.out.bam
+-rw------- 1 agonza84 isaac2846 3.0G Nov 20 16:37 results/03_alignment/Col_3h_rep1.Aligned.sortedByCoord.out.bam
+-rw------- 1 agonza84 isaac2846 3.1G Nov 20 16:41 results/03_alignment/Col_3h_rep2.Aligned.sortedByCoord.out.bam
+-rw------- 1 agonza84 isaac2846 2.7G Nov 20 16:44 results/03_alignment/Col_3h_rep3.Aligned.sortedByCoord.out.bam
+-rw------- 1 agonza84 isaac2846 2.3M Nov 20 16:45 results/04_counts/gene_counts.txt
+-rw------- 1 agonza84 isaac2846  866 Nov 20 16:45 results/04_counts/gene_counts.txt.summary
+
+results/05_deseq2:
+total 15M
+-rw-r--r-- 1 agonza84 isaac2846 8.7M Nov 20 16:59 dds.rds
+-rw-r--r-- 1 agonza84 isaac2846 249K Nov 20 16:59 dispersion_plot.png
+-rw-r--r-- 1 agonza84 isaac2846 179K Nov 20 17:00 heatmap_top20.png
+-rw-r--r-- 1 agonza84 isaac2846  86K Nov 20 17:00 ma_plot1.png
+-rw-r--r-- 1 agonza84 isaac2846  87K Nov 20 17:00 ma_plot2.png
+-rw-r--r-- 1 agonza84 isaac2846  700 Nov 20 17:00 pca_coordinates.csv
+-rw-r--r-- 1 agonza84 isaac2846  68K Nov 20 17:00 pca_plot.png
+-rw-r--r-- 1 agonza84 isaac2846  28K Nov 20 17:00 plotcounts_AT4G25480.png
+-rw-r--r-- 1 agonza84 isaac2846  70K Nov 20 17:00 sample_distance_heatmap.png
+-rw-r--r-- 1 agonza84 isaac2846 3.4M Nov 20 17:00 star_featurecounts_results.csv
+-rw-r--r-- 1 agonza84 isaac2846 1.1M Nov 20 17:00 star_featurecounts_sig_results.csv
+-rw-r--r-- 1 agonza84 isaac2846 846K Nov 20 17:00 volcano_plot.png
+
+results/06_enrichment:
+total 2.5M
+-rw-r--r-- 1 agonza84 isaac2846 127K Nov 20 17:14 ath04075.pathview.png
+-rw-r--r-- 1 agonza84 isaac2846 138K Nov 20 17:14 ath04075.png
+-rw-r--r-- 1 agonza84 isaac2846  47K Nov 20 17:14 ath04075.xml
+-rw-r--r-- 1 agonza84 isaac2846 164K Nov 20 17:13 gseaplot_1.png
+-rw-r--r-- 1 agonza84 isaac2846 162K Nov 20 17:13 gseaplot_2.png
+-rw-r--r-- 1 agonza84 isaac2846 159K Nov 20 17:13 gseaplot_3.png
+-rw-r--r-- 1 agonza84 isaac2846 154K Nov 20 17:13 gseaplot_4.png
+-rw-r--r-- 1 agonza84 isaac2846 142K Nov 20 17:13 gseaplot_5.png
+-rw-r--r-- 1 agonza84 isaac2846 349K Nov 20 17:13 gseGO_dotplot.png
+-rw-r--r-- 1 agonza84 isaac2846 111K Nov 20 17:13 gseGO_results.csv
+-rw-r--r-- 1 agonza84 isaac2846 597K Nov 20 17:13 gseGO_ridgeplot.png
+-rw-r--r-- 1 agonza84 isaac2846 226K Nov 20 17:14 gseKEGG_dotplot.png
+-rw-r--r-- 1 agonza84 isaac2846  12K Nov 20 17:14 gseKEGG_results.csv
+-rw-r--r-- 1 agonza84 isaac2846  77K Nov 20 17:14 kegg_input_DEGs.csv
+-rw-r--r-- 1 agonza84 isaac2846 1.1K Nov 20 17:14 kegg_ora_results.csv
+
+########## 1. RAW QC: new vs old run (SAME means the numbers on page 1 stay)
+SAME
+Sample         fastqc-percent_duplicates  fastqc-percent_gc  fastqc-avg_sequence_length  fastqc-median_sequence_length  fastqc-percent_fails  fastqc-total_sequences
+Col_0h_rep1_1  56.4501744770241           46.0               144.81657573289118          150                            20.0                  25.96395
+Col_0h_rep1_2  67.94872145304475          46.0               144.08687193204423          150                            10.0                  25.96395
+Col_0h_rep2_1  51.94726725045347          46.0               145.05098436694766          150                            20.0                  26.387873
+Col_0h_rep2_2  68.71607799773304          46.0               144.3761945875668           150                            10.0                  26.387873
+Col_0h_rep3_1  51.57179020581141          46.0               145.0790547165125           150                            20.0                  24.861324999999997
+Col_0h_rep3_2  67.80607428771124          46.0               144.47571653964542          150                            10.0                  24.861324999999997
+Col_3h_rep1_1  55.64149774173597          46.0               144.7395341285084           150                            20.0                  26.889089
+Col_3h_rep1_2  67.54209220284076          46.0               144.0270570341747           150                            10.0                  26.889089
+Col_3h_rep2_1  52.744137254244315         46.0               145.41077066271822          150                            20.0                  28.472222
+Col_3h_rep2_2  69.14179654867327          46.0               144.77426510653086          150                            10.0                  28.472222
+Col_3h_rep3_1  52.531817565095714         46.0               145.043071475791            150                            20.0                  25.054679
+Col_3h_rep3_2  67.58083377583338          46.0               144.1660511595459           150                            10.0                  25.054679
+
+########## 2. TRIMMED QC: new vs old run (SAME means the numbers on page 2 stay)
+SAME
+Sample         fastp-pct_duplication  fastp-after_filtering_q30_rate  fastp-after_filtering_q30_bases  fastp-filtering_result_passed_filter_reads  fastp-after_filtering_gc_content  fastp-pct_surviving_reads  fastp-pct_surviving_bases  fastp-pct_adapter   fastp-before_filtering_read1_mean_length  fastp-before_filtering_read2_mean_length  fastqc-percent_duplicates  fastqc-percent_gc  fastqc-avg_sequence_length  fastqc-median_sequence_length  fastqc-percent_fails  fastqc-total_sequences
+Col_0h_rep1    19.1667                96.09299999999999               7179.511229                      51.919858                                   46.156000000000006                99.98451314226071          99.87427176061668          3.3873389834751646  144.0                                     143.0                                                                                                                                                                    
+Col_0h_rep1_1                                                                                                                                                                                                                                                                                                                                      56.45545852570638          46.0               144.62583227789258          150                            20.0                  25.959929
+Col_0h_rep1_2                                                                                                                                                                                                                                                                                                                                      67.95588486330657          46.0               143.90112322726307          150                            10.0                  25.959929
+Col_0h_rep2    19.7456                96.53699999999999               7343.093293                      52.76578                                    46.1818                           99.98111632566975          99.86901813867235          3.5063909849801083  144.0                                     143.0                                                                                                                                                                    
+Col_0h_rep2_1                                                                                                                                                                                                                                                                                                                                      51.95165525223601          46.0               144.85437770464114          150                            20.0                  26.38289
+Col_0h_rep2_2                                                                                                                                                                                                                                                                                                                                      68.72542164136138          46.0               144.18761598899894          150                            10.0                  26.38289
+Col_0h_rep3    18.025                 96.4637                         6916.040829                      49.713696                                   46.226                            99.98199211023547          99.86700223127694          3.5683174569336105  144.0                                     144.0                                                                                                                                                                    
+Col_0h_rep3_1                                                                                                                                                                                                                                                                                                                                      51.57915815416977          46.0               144.87892280227967          150                            20.0                  24.856848
+Col_0h_rep3_2                                                                                                                                                                                                                                                                                                                                      67.81388902828556          46.0               144.28134259017878          150                            10.0                  24.856848
+Col_3h_rep1    17.9136                96.0531                         7428.539613999999                53.769971999999996                          46.0999                           99.9847410226505           99.87041087326917          3.495533076631938   144.0                                     143.0                                                                                                                                                                    
+Col_3h_rep1_1                                                                                                                                                                                                                                                                                                                                      55.643419678388355         46.0               144.5424480042504           150                            20.0                  26.884985999999998
+Col_3h_rep1_2                                                                                                                                                                                                                                                                                                                                      67.54981820202262          46.0               143.83413757403483          150                            10.0                  26.884985999999998
+Col_3h_rep2    18.919900000000002     96.4851                         7940.097989999999                56.93458                                    46.068                            99.98267785352334          99.87661913358914          3.2697799279592576  145.0                                     144.0                                                                                                                                                                    
+Col_3h_rep2_1                                                                                                                                                                                                                                                                                                                                      52.74201245912516          46.0               145.22317862009345          150                            20.0                  28.46729
+Col_3h_rep2_2                                                                                                                                                                                                                                                                                                                                      69.15730171819638          46.0               144.59759973639922          150                            10.0                  28.46729
+Col_3h_rep3    18.5896                96.258                          6947.149197                      50.100082                                   46.0818                           99.98148848763937          99.87292176021776          3.3588376845698162  144.0                                     143.0                                                                                                                                                                    
+Col_3h_rep3_1                                                                                                                                                                                                                                                                                                                                      52.525478859677946         46.0               144.8510937367328           150                            20.0                  25.050041
+Col_3h_rep3_2                                                                                                                                                                                                                                                                                                                                      67.59104927942924          46.0               143.9862141543002           150                            10.0                  25.050041
+
+########## 3. STAR logs: new vs old run, time lines ignored
+Col_0h_rep1.Log.final.out SAME
+Col_0h_rep2.Log.final.out SAME
+Col_0h_rep3.Log.final.out SAME
+Col_3h_rep1.Log.final.out SAME
+Col_3h_rep2.Log.final.out SAME
+Col_3h_rep3.Log.final.out SAME
+results/03_alignment/Col_0h_rep1.Log.final.out:                          Number of input reads |	25959929
+results/03_alignment/Col_0h_rep1.Log.final.out:                        Uniquely mapped reads % |	98.45%
+results/03_alignment/Col_0h_rep1.Log.final.out:             % of reads mapped to multiple loci |	1.10%
+results/03_alignment/Col_0h_rep1.Log.final.out:             % of reads mapped to too many loci |	0.00%
+results/03_alignment/Col_0h_rep1.Log.final.out:       % of reads unmapped: too many mismatches |	0.00%
+results/03_alignment/Col_0h_rep1.Log.final.out:                 % of reads unmapped: too short |	0.45%
+results/03_alignment/Col_0h_rep1.Log.final.out:                     % of reads unmapped: other |	0.00%
+results/03_alignment/Col_0h_rep2.Log.final.out:                          Number of input reads |	26382890
+results/03_alignment/Col_0h_rep2.Log.final.out:                        Uniquely mapped reads % |	98.44%
+results/03_alignment/Col_0h_rep2.Log.final.out:             % of reads mapped to multiple loci |	1.08%
+results/03_alignment/Col_0h_rep2.Log.final.out:             % of reads mapped to too many loci |	0.00%
+results/03_alignment/Col_0h_rep2.Log.final.out:       % of reads unmapped: too many mismatches |	0.00%
+results/03_alignment/Col_0h_rep2.Log.final.out:                 % of reads unmapped: too short |	0.48%
+results/03_alignment/Col_0h_rep2.Log.final.out:                     % of reads unmapped: other |	0.00%
+results/03_alignment/Col_0h_rep3.Log.final.out:                          Number of input reads |	24856848
+results/03_alignment/Col_0h_rep3.Log.final.out:                        Uniquely mapped reads % |	98.42%
+results/03_alignment/Col_0h_rep3.Log.final.out:             % of reads mapped to multiple loci |	1.10%
+results/03_alignment/Col_0h_rep3.Log.final.out:             % of reads mapped to too many loci |	0.00%
+results/03_alignment/Col_0h_rep3.Log.final.out:       % of reads unmapped: too many mismatches |	0.00%
+results/03_alignment/Col_0h_rep3.Log.final.out:                 % of reads unmapped: too short |	0.47%
+results/03_alignment/Col_0h_rep3.Log.final.out:                     % of reads unmapped: other |	0.00%
+results/03_alignment/Col_3h_rep1.Log.final.out:                          Number of input reads |	26884986
+results/03_alignment/Col_3h_rep1.Log.final.out:                        Uniquely mapped reads % |	98.48%
+results/03_alignment/Col_3h_rep1.Log.final.out:             % of reads mapped to multiple loci |	1.08%
+results/03_alignment/Col_3h_rep1.Log.final.out:             % of reads mapped to too many loci |	0.00%
+results/03_alignment/Col_3h_rep1.Log.final.out:       % of reads unmapped: too many mismatches |	0.00%
+results/03_alignment/Col_3h_rep1.Log.final.out:                 % of reads unmapped: too short |	0.44%
+results/03_alignment/Col_3h_rep1.Log.final.out:                     % of reads unmapped: other |	0.00%
+results/03_alignment/Col_3h_rep2.Log.final.out:                          Number of input reads |	28467290
+results/03_alignment/Col_3h_rep2.Log.final.out:                        Uniquely mapped reads % |	98.55%
+results/03_alignment/Col_3h_rep2.Log.final.out:             % of reads mapped to multiple loci |	1.01%
+results/03_alignment/Col_3h_rep2.Log.final.out:             % of reads mapped to too many loci |	0.00%
+results/03_alignment/Col_3h_rep2.Log.final.out:       % of reads unmapped: too many mismatches |	0.00%
+results/03_alignment/Col_3h_rep2.Log.final.out:                 % of reads unmapped: too short |	0.43%
+results/03_alignment/Col_3h_rep2.Log.final.out:                     % of reads unmapped: other |	0.00%
+results/03_alignment/Col_3h_rep3.Log.final.out:                          Number of input reads |	25050041
+results/03_alignment/Col_3h_rep3.Log.final.out:                        Uniquely mapped reads % |	98.36%
+results/03_alignment/Col_3h_rep3.Log.final.out:             % of reads mapped to multiple loci |	1.16%
+results/03_alignment/Col_3h_rep3.Log.final.out:             % of reads mapped to too many loci |	0.00%
+results/03_alignment/Col_3h_rep3.Log.final.out:       % of reads unmapped: too many mismatches |	0.00%
+results/03_alignment/Col_3h_rep3.Log.final.out:                 % of reads unmapped: too short |	0.48%
+results/03_alignment/Col_3h_rep3.Log.final.out:                     % of reads unmapped: other |	0.00%
+
+########## 3. samtools stats and flagstat (MultiQC general stats)
+Sample       samtools_stats-error_rate  samtools_stats-non_primary_alignments  samtools_stats-reads_mapped  samtools_stats-reads_mapped_percent  samtools_stats-reads_properly_paired_percent  samtools_stats-reads_MQ0_percent  samtools_stats-raw_total_sequences  samtools_stats-insert_size_average  samtools_flagstat-flagstat_total  samtools_flagstat-mapped_passed  samtools_flagstat-mapped_passed_pct  star-total_reads    star-mapped         star-mapped_percent  star-uniquely_mapped  star-uniquely_mapped_percent  star-multimapped
+Col_0h_rep1  0.0                        0.862431                               51.6781                      100.0                                99.99156702742555                             0.04131537343671691               51.6781                             298.4                               52.540530999999994                52.540530999999994               100.0                                25.959929           25.841229           99.55                25.556545999999997    98.45                         0.28468299999999996
+Col_0h_rep2  0.0                        0.866105                               52.507479                    100.0                                99.98935199307512                             0.04085322778494089               52.507479                           295.9                               53.373584                         53.373584                        100.0                                26.38289            26.256535           99.52                25.970774             98.44                         0.285761
+Col_0h_rep3  0.0                        0.8320369999999999                     49.47109                     100.0                                99.9896990343249                              0.03885501613164375               49.47109                            295.6                               50.303126999999996                50.303126999999996               100.0                                24.856848           24.738093           99.52                24.463708             98.42                         0.274385
+Col_3h_rep1  0.0                        0.8589669999999999                     53.528161999999995           100.0                                99.99220597187701                             0.03759703163355394               53.528161999999995                  291.6                               54.387128999999995                54.387128999999995               100.0                                26.884985999999998  26.766167           99.56                26.475434999999997    98.48                         0.290732
+Col_3h_rep2  0.0                        0.8633689999999999                     56.682832                    100.0                                99.98973586923108                             0.037203504581422464              56.682832                           297.5                               57.546200999999996                57.546200999999996               100.0                                28.46729            28.344324999999998  99.56                28.055557999999998    98.55                         0.288767
+Col_3h_rep3  0.0                        0.8449939999999999                     49.854326                    100.0                                99.98948135413565                             0.03970367586556079               49.854326                           293.3                               50.69932                          50.69932                         100.0                                25.050041           24.929785           99.52                24.638393999999998    98.36                         0.291391
+
+########## 4. featureCounts summary
+Status                         Col_0h_rep1.Aligned.sortedByCoord.out.bam  Col_0h_rep2.Aligned.sortedByCoord.out.bam  Col_0h_rep3.Aligned.sortedByCoord.out.bam  Col_3h_rep1.Aligned.sortedByCoord.out.bam  Col_3h_rep2.Aligned.sortedByCoord.out.bam  Col_3h_rep3.Aligned.sortedByCoord.out.bam
+Assigned                       50663982                                   51489087                                   48519489                                   52413188                                   55541339                                   48770652
+Unassigned_Unmapped            0                                          0                                          0                                          0                                          0                                          0
+Unassigned_Read_Type           0                                          0                                          0                                          0                                          0                                          0
+Unassigned_Singleton           0                                          0                                          0                                          0                                          0                                          0
+Unassigned_MappingQuality      0                                          0                                          0                                          0                                          0                                          0
+Unassigned_Chimera             0                                          0                                          0                                          0                                          0                                          0
+Unassigned_FragmentLength      0                                          0                                          0                                          0                                          0                                          0
+Unassigned_Duplicate           0                                          0                                          0                                          0                                          0                                          0
+Unassigned_MultiMapping        1431752                                    1437542                                    1380742                                    1440381                                    1440835                                    1427706
+Unassigned_Secondary           0                                          0                                          0                                          0                                          0                                          0
+Unassigned_NonSplit            0                                          0                                          0                                          0                                          0                                          0
+Unassigned_NoFeatures          300468                                     297533                                     267908                                     388359                                     412993                                     367324
+Unassigned_Overlapping_Length  0                                          0                                          0                                          0                                          0                                          0
+Unassigned_Ambiguity           144329                                     149422                                     134988                                     145201                                     151034                                     133638
+
+percentages of each sample (each category / all evaluated reads)
+Sample               Total  Assigned  Unmapped     Multi    NoFeat     Ambig
+Col_0h_rep1       52540531    96.43%     0.00%     2.73%     0.57%     0.27%
+Col_0h_rep2       53373584    96.47%     0.00%     2.69%     0.56%     0.28%
+Col_0h_rep3       50303127    96.45%     0.00%     2.74%     0.53%     0.27%
+Col_3h_rep1       54387129    96.37%     0.00%     2.65%     0.71%     0.27%
+Col_3h_rep2       57546201    96.52%     0.00%     2.50%     0.72%     0.26%
+Col_3h_rep3       50699320    96.20%     0.00%     2.82%     0.72%     0.26%
+
+lines of the count matrix (genes = lines - 2)
+33247 results/04_counts/gene_counts.txt
+sample names in the count matrix
+Col_0h_rep1.Aligned.sortedByCoord.out.bam	Col_0h_rep2.Aligned.sortedByCoord.out.bam	Col_0h_rep3.Aligned.sortedByCoord.out.bam	Col_3h_rep1.Aligned.sortedByCoord.out.bam	Col_3h_rep2.Aligned.sortedByCoord.out.bam	Col_3h_rep3.Aligned.sortedByCoord.out.bam
+
+########## 5. DESeq2
+genes in the results table (lines - 1):
+33246 results/05_deseq2/star_featurecounts_results.csv
+significant genes (padj < 0.05), up and down:
+total 8218 up 4316 down 3902
+top 10 significant genes:
+"","baseMean","log2FoldChange","lfcSE","stat","pvalue","padj"
+"gene-AT4G25470",16498.5747151566,9.50436061735425,0.227833792446192,41.7162024794848,0,0
+"gene-AT1G11210",3651.94081647454,7.40510895605472,0.141107107964255,52.4786388360434,0,0
+"gene-AT1G76650",3347.83148366634,6.77235088118241,0.125956929024402,53.7671959267152,0,0
+"gene-AT5G37260",14766.308062057,6.01355375250572,0.064981150756031,92.5430479845356,0,0
+"gene-AT1G22570",2464.55027672413,5.67577495438117,0.118094285109201,48.0613854356528,0,0
+"gene-AT1G51090",2144.63933955594,5.54834889330607,0.127987655825692,43.350656416916,0,0
+"gene-AT1G27730",2733.06558194268,5.52559166316578,0.108512588657308,50.9212039961192,0,0
+"gene-AT1G07135",1662.51296047756,5.52058145982845,0.131986248459089,41.8269442785143,0,0
+"gene-AT4G29780",4806.59551231785,5.41769105167231,0.0911850185485312,59.4142671450888,0,0
+"gene-AT5G20230",4306.50891728958,5.23280968513016,0.0874278197034475,59.8529129844447,0,0
+
+CBF and COR genes (columns: gene, baseMean, log2FoldChange, lfcSE, stat, pvalue, padj)
+AT4G25490 CBF1, AT4G25470 CBF2, AT4G25480 CBF3, AT5G51990 CBF4, AT2G42540 COR15A, AT2G42530 COR15B, AT1G20440 COR47, AT5G52310 COR78, AT5G15960 KIN1, AT5G15970 COR6.6
+"gene-AT4G25470",16498.5747151566,9.50436061735425,0.227833792446192,41.7162024794848,0,0
+"gene-AT1G20440",30874.039587772,2.21512792050495,0.0582578102262815,38.0228489862747,2.41983116292861e-316,1.23427170818447e-313
+"gene-AT4G25480",12194.2387872253,9.64446584146012,0.428923436295617,22.4852853104839,5.78276532339796e-112,7.57994540686516e-110
+"gene-AT5G52310",9114.41530844675,1.85263503299006,0.0826059535397125,22.4273790641423,2.12809518135028e-111,2.77397206889009e-109
+"gene-AT4G25490",7923.42113896303,9.38859327900264,0.467983209817311,20.0618164969374,1.59162203494721e-89,1.63790472833186e-87
+"gene-AT5G51990",598.168169646293,8.78992073399172,0.536085100977225,16.3965025664184,2.02569393717778e-60,1.31658883235463e-58
+"gene-AT5G15970",8718.09901422516,1.04913396823524,0.0733773466693089,14.2977910193917,2.25865738228544e-46,1.08596061804433e-44
+"gene-AT2G42530",3743.62391393637,3.94048010717208,0.276961410985934,14.2275419999655,6.18166100232168e-46,2.94199416019216e-44
+"gene-AT2G42540",7486.36059991222,1.54816210528044,0.218347652065965,7.09035380335906,1.33769565309514e-12,1.83117579396565e-11
+"gene-AT5G15960",1841.89998598269,0.216867843491823,0.0919161885741197,2.35940857487737,0.018304090504702,0.0518995619953865
+
+########## 6. Enrichment files
+   117 results/06_enrichment/gseGO_results.csv
+    21 results/06_enrichment/gseKEGG_results.csv
+   578 results/06_enrichment/kegg_input_DEGs.csv
+     4 results/06_enrichment/kegg_ora_results.csv
+   720 total

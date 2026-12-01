@@ -1,0 +1,35 @@
+fastp trimming
+Col_0h_rep1
+Col_0h_rep2
+Col_0h_rep3
+Col_3h_rep1
+Col_3h_rep2
+Col_3h_rep3
+FastQC on trimmed reads
+application/gzip
+application/gzip
+application/gzip
+application/gzip
+application/gzip
+application/gzip
+application/gzip
+application/gzip
+application/gzip
+application/gzip
+application/gzip
+application/gzip
+Analysis complete for Col_0h_rep3_2.trimmed.fastq.gz
+Analysis complete for Col_0h_rep3_1.trimmed.fastq.gz
+Analysis complete for Col_3h_rep3_2.trimmed.fastq.gz
+Analysis complete for Col_3h_rep3_1.trimmed.fastq.gz
+Analysis complete for Col_0h_rep1_1.trimmed.fastq.gz
+Analysis complete for Col_0h_rep2_1.trimmed.fastq.gz
+Analysis complete for Col_0h_rep1_2.trimmed.fastq.gz
+Analysis complete for Col_0h_rep2_2.trimmed.fastq.gz
+Analysis complete for Col_3h_rep1_1.trimmed.fastq.gz
+Analysis complete for Col_3h_rep1_2.trimmed.fastq.gz
+Analysis complete for Col_3h_rep2_1.trimmed.fastq.gz
+Analysis complete for Col_3h_rep2_2.trimmed.fastq.gz
+MultiQC on trimmed reads (fastp + FastQC)
+MultiQC on raw and trimmed reads in one report
+Completed: Fri Nov 13 13:21:06 EST 2026

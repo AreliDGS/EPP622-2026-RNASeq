@@ -1,0 +1,11 @@
+
+/// MultiQC 🔍 v1.35
+
+     update_config | Report title: STAR alignment + samtools stats (PRJNA815365)
+       file_search | Search path: /lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/03_alignment
+          samtools | Found 6 stats reports
+          samtools | Found 6 flagstat reports
+              star | Found 6 reports
+     write_results | Data        : results/03_alignment/multiqc_alignment_report_data
+     write_results | Report      : results/03_alignment/multiqc_alignment_report.html
+           multiqc | MultiQC complete

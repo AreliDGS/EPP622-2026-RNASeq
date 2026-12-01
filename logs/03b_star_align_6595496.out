@@ -1,0 +1,44 @@
+STAR alignment of the trimmed reads
+Col_0h_rep1
+Nov 13 13:21:26 ..... started STAR run
+Nov 13 13:21:26 ..... loading genome
+Nov 13 13:21:29 ..... started mapping
+Nov 13 13:25:01 ..... finished mapping
+Nov 13 13:25:01 ..... started sorting BAM
+Nov 13 13:25:44 ..... finished successfully
+Col_0h_rep2
+Nov 13 13:26:03 ..... started STAR run
+Nov 13 13:26:03 ..... loading genome
+Nov 13 13:26:04 ..... started mapping
+Nov 13 13:29:40 ..... finished mapping
+Nov 13 13:29:41 ..... started sorting BAM
+Nov 13 13:30:21 ..... finished successfully
+Col_0h_rep3
+Nov 13 13:30:39 ..... started STAR run
+Nov 13 13:30:39 ..... loading genome
+Nov 13 13:30:40 ..... started mapping
+Nov 13 13:34:02 ..... finished mapping
+Nov 13 13:34:02 ..... started sorting BAM
+Nov 13 13:34:40 ..... finished successfully
+Col_3h_rep1
+Nov 13 13:34:58 ..... started STAR run
+Nov 13 13:34:58 ..... loading genome
+Nov 13 13:35:02 ..... started mapping
+Nov 13 13:38:33 ..... finished mapping
+Nov 13 13:38:33 ..... started sorting BAM
+Nov 13 13:39:16 ..... finished successfully
+Col_3h_rep2
+Nov 13 13:39:35 ..... started STAR run
+Nov 13 13:39:36 ..... loading genome
+Nov 13 13:39:36 ..... started mapping
+Nov 13 13:43:22 ..... finished mapping
+Nov 13 13:43:22 ..... started sorting BAM
+Nov 13 13:44:07 ..... finished successfully
+Col_3h_rep3
+Nov 13 13:44:26 ..... started STAR run
+Nov 13 13:44:27 ..... loading genome
+Nov 13 13:44:29 ..... started mapping
+Nov 13 13:47:57 ..... finished mapping
+Nov 13 13:47:57 ..... started sorting BAM
+Nov 13 13:48:39 ..... finished successfully
+Completed: Fri Nov 13 13:48:56 EST 2026

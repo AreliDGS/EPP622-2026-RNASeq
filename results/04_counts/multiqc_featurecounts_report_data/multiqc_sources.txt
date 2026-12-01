@@ -1,0 +1,7 @@
+Module	Section	Sample Name	Source
+featureCounts	all_sections	Col_0h_rep1	/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/04_counts/gene_counts.txt.summary
+featureCounts	all_sections	Col_0h_rep2	/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/04_counts/gene_counts.txt.summary
+featureCounts	all_sections	Col_0h_rep3	/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/04_counts/gene_counts.txt.summary
+featureCounts	all_sections	Col_3h_rep1	/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/04_counts/gene_counts.txt.summary
+featureCounts	all_sections	Col_3h_rep2	/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/04_counts/gene_counts.txt.summary
+featureCounts	all_sections	Col_3h_rep3	/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/04_counts/gene_counts.txt.summary

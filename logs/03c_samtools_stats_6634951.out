@@ -1,0 +1,9 @@
+samtools stats and flagstat on each BAM file
+Col_0h_rep1
+Col_0h_rep2
+Col_0h_rep3
+Col_3h_rep1
+Col_3h_rep2
+Col_3h_rep3
+MultiQC on STAR logs and samtools stats
+Completed: Fri Nov 20 16:54:50 EST 2026

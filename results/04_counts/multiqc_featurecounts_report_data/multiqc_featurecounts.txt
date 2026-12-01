@@ -1,0 +1,7 @@
+Sample	Total	Assigned	Unassigned_Unmapped	Unassigned_Read_Type	Unassigned_Singleton	Unassigned_MappingQuality	Unassigned_Chimera	Unassigned_FragmentLength	Unassigned_Duplicate	Unassigned_MultiMapping	Unassigned_Secondary	Unassigned_NonSplit	Unassigned_NoFeatures	Unassigned_Overlapping_Length	Unassigned_Ambiguity	percent_assigned
+Col_0h_rep1	52540531	50663982	0	0	0	0	0	0	0	1431752	0	0	300468	0	144329	96.4283783123547
+Col_0h_rep2	53373584	51489087	0	0	0	0	0	0	0	1437542	0	0	297533	0	149422	96.4692327950096
+Col_0h_rep3	50303127	48519489	0	0	0	0	0	0	0	1380742	0	0	267908	0	134988	96.45422043047145
+Col_3h_rep1	54387129	52413188	0	0	0	0	0	0	0	1440381	0	0	388359	0	145201	96.37057326559746
+Col_3h_rep2	57546201	55541339	0	0	0	0	0	0	0	1440835	0	0	412993	0	151034	96.51608279059116
+Col_3h_rep3	50699320	48770652	0	0	0	0	0	0	0	1427706	0	0	367324	0	133638	96.19587008267565

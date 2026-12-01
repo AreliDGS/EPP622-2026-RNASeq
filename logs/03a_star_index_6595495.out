@@ -1,0 +1,16 @@
+STAR genome index (TAIR10.1 genome + genomic_modified.gff)
+Nov 13 13:07:53 ..... started STAR run
+Nov 13 13:07:53 ... starting to generate Genome files
+Nov 13 13:07:54 ..... processing annotations GTF
+Nov 13 13:07:57 ... starting to sort Suffix Array. This may take a long time...
+Nov 13 13:07:58 ... sorting Suffix Array chunks and saving them to disk...
+Nov 13 13:08:06 ... loading chunks from disk, packing SA...
+Nov 13 13:08:09 ... finished generating suffix array
+Nov 13 13:08:09 ... generating Suffix Array index
+Nov 13 13:08:19 ... completed Suffix Array index
+Nov 13 13:08:19 ..... inserting junctions into the genome indices
+Nov 13 13:09:01 ... writing Genome to disk ...
+Nov 13 13:09:01 ... writing Suffix Array to disk ...
+Nov 13 13:09:02 ... writing SAindex to disk
+Nov 13 13:09:02 ..... finished successfully
+Completed: Fri Nov 13 13:09:02 EST 2026

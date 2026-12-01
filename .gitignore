@@ -9,3 +9,8 @@ results/05_filtering/
 index.html
 ASCIIGenome*
 !results/06_evaluation/
+scripts/collect_results.R
+scripts/enrichment_table.R
+scripts/run_all.sh
+scripts/overlap.py
+logs/
